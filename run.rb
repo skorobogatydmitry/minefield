@@ -126,8 +126,8 @@ class Field
 
   def controls
     [
-      '* arrows to navigate',
-      '* Space to reveal a cell',
+      '* Arrows to navigate',
+      '* Space to dig the place',
       '* Enter to claim a mine',
       '* q to quit the mission'
     ]
