@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+# One cell of the field
 class Dot
   NUMBERS = %w[⠀⠀ ㊀ ㊁ ㊂ ㊃ ㊄ ㊅ ㊆ ㊇]
   attr_reader :has_mine, :x, :y

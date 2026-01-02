@@ -2,8 +2,8 @@
 
 source 'https://rubygems.org'
 
-gem 'tty-reader'
+gem 'text-ui', '0.2.5'
 
-group :dev do
+group(:dev) {
   gem 'rubocop'
-end
+}
