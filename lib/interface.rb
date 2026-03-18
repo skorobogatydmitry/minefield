@@ -3,7 +3,7 @@
 # Prepared parts of the TUI
 
 module Interface
-  FPS = 5
+  FPS = 30
   NOTE = Tui::Block.column(
     'Brochure in your pocket says:',
     '* Arrows to navigate',
